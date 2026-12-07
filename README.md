@@ -5,3 +5,5 @@
 [Открыть сайт](https://indievinyl.github.io/pedestrian-dtp/)
 
 При push в `main` GitHub Actions распаковывает `dashboard.html.gz` и публикует интерактивный отчёт.
+
+Для ручного запуска откройте Actions → GitHub Pages → Run workflow.
